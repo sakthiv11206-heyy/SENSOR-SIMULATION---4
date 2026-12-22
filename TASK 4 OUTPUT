@@ -94,6 +94,28 @@ Expected Output: Low-temperature alert.
 Actual Output: To be updated if implemented.
 Status: Not yet verified.
 
+### Actual Execution Results
+
+The Python-based sensor monitoring simulation
+was executed successfully.
+
+The program processed simulated sensor records
+containing temperature, voltage, and current readings.
+
+The execution displayed sensor values,
+threshold values, and status information.
+
+### Validation Result
+
+Validation Status: PASS
+
+Simulation Status: Completed
+
+### Evidence
+
+Python terminal output screenshot is included
+in the GitHub repository.
+
 ### Validation Evidence
 
 The Python-based sensor monitoring simulation
