@@ -1,0 +1,133 @@
+# TASK 4: DOCUMENT PROTOTYPE
+
+## SWYNEX Technologies
+### Embedded Systems Internship
+
+**Student Name:** Sakthi V
+**Project:** Sensor Monitoring Simulation
+**Programming Language:** Python
+**Task:** Document Prototype
+
+---
+
+## 1. Project Overview
+
+This project demonstrates a Python-based
+temperature monitoring simulation.
+
+The system processes simulated temperature
+readings and identifies abnormal conditions
+using predefined threshold values.
+
+The prototype demonstrates sensor monitoring
+concepts without physical hardware.
+
+## 2. Problem Statement
+
+Temperature monitoring is important in
+electronic and industrial applications.
+
+This project demonstrates automated
+temperature monitoring through simulation.
+
+## 3. Project Objectives
+
+- Simulate temperature sensor readings.
+- Monitor temperature variations.
+- Detect abnormal temperature conditions.
+- Generate alerts.
+- Validate sensor monitoring logic.
+- Document prototype functionality.
+
+## 4. Tools and Technologies
+
+- Python
+- Visual Studio Code
+- GitHub
+- Simulated Sensor Data
+
+## 5. Prototype Working
+
+Step 1: Simulated temperature data is provided.
+
+Step 2: Python processes the temperature readings.
+
+Step 3: Temperature values are compared with
+predefined thresholds.
+
+Step 4: Normal and abnormal conditions
+are identified.
+
+Step 5: Monitoring results are displayed.
+
+## 6. Design Decisions
+
+- Python was selected for implementation.
+- Software simulation was used instead of hardware.
+- Threshold-based monitoring logic was selected.
+- Test cases were prepared for validation.
+- GitHub was used for project documentation.
+
+## 7. Assumptions
+
+- Temperature readings are simulated.
+- Threshold values are predefined.
+- No physical sensor is connected.
+- The project is intended for educational use.
+
+## 8. Testing and Validation
+
+### Test Case T01: Normal Temperature
+Input: Temperature within normal range.
+Expected Output: Normal condition.
+
+### Test Case T02: High Temperature
+Input: Temperature above threshold.
+Expected Output: High-temperature alert.
+
+### Test Case T03: Low Temperature
+Input: Temperature below threshold.
+Expected Output: Low-temperature alert
+(if implemented in the Python program).
+
+Actual results should be recorded using
+the validation evidence.
+
+## 9. Expected Results
+
+- Simulated temperature monitoring.
+- Normal condition identification.
+- Abnormal condition detection.
+- Alert generation.
+- Validation of sensor monitoring logic.
+
+## 10. Limitations
+
+- No physical temperature sensor is used.
+- Temperature values are simulated.
+- Hardware-level performance is not evaluated.
+- Results depend on input data and thresholds.
+
+## 11. Future Enhancements
+
+- Arduino Uno integration.
+- DHT11 sensor implementation.
+- Real-time temperature monitoring.
+- LCD display integration.
+- IoT-based monitoring.
+
+## 12. Conclusion
+
+The project demonstrates temperature monitoring
+and abnormal-condition detection using Python.
+
+The simulated prototype provides a foundation
+for future real-time embedded system development.
+
+---
+
+**Developed by:** Sakthi V
+
+**Internship:** Embedded Systems Internship
+
+**Organization:** SWYNEX Technologies
