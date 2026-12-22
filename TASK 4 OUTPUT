@@ -77,23 +77,32 @@ Step 5: Monitoring results are displayed.
 
 ## 8. Testing and Validation
 
-### Test Case T01: Normal Temperature
-Input: Temperature within normal range.
+### Actual Validation Results
+
+#### Test Case T01: Normal Temperature
 Expected Output: Normal condition.
+Actual Output: To be updated after execution.
+Status: Pending verification.
 
-### Test Case T02: High Temperature
-Input: Temperature above threshold.
+#### Test Case T02: High Temperature
 Expected Output: High-temperature alert.
+Actual Output: To be updated after execution.
+Status: Pending verification.
 
-### Test Case T03: Low Temperature
-Input: Temperature below threshold.
-Expected Output: Low-temperature alert
-(if implemented in the Python program).
+#### Test Case T03: Low Temperature
+Expected Output: Low-temperature alert.
+Actual Output: To be updated if implemented.
+Status: Not yet verified.
 
-Actual results should be recorded using
-the validation evidence.
+### Validation Evidence
 
-## 9. Expected Results
+The Python-based sensor monitoring simulation
+will be validated using simulated temperature inputs.
+
+Actual program outputs and test results will be
+recorded after execution.
+
+
 
 - Simulated temperature monitoring.
 - Normal condition identification.
